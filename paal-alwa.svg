@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f6e6cb"/><stop offset="1" stop-color="#dec19b"/></linearGradient><linearGradient id="alwa" x2=".8" y2="1"><stop stop-color="#d96d43"/><stop offset=".55" stop-color="#a8432d"/><stop offset="1" stop-color="#63251f"/></linearGradient><linearGradient id="plate"><stop stop-color="#fff8e9"/><stop offset="1" stop-color="#d4b77e"/></linearGradient></defs>
+  <rect width="800" height="680" fill="url(#bg)"/><circle cx="679" cy="109" r="145" fill="#fff4dd" opacity=".27"/><ellipse cx="406" cy="490" rx="279" ry="114" fill="#59382b" opacity=".19"/><ellipse cx="400" cy="454" rx="297" ry="111" fill="url(#plate)"/><ellipse cx="400" cy="442" rx="255" ry="78" fill="#f1e4ce"/>
+  <g stroke="#712f23" stroke-width="4" stroke-linejoin="round"><path d="m218 387 84-36 98 19-87 45z" fill="#c45938"/><path d="m218 387 95 28v49l-93-29z" fill="url(#alwa)"/><path d="m313 415 87-45v47l-87 47z" fill="#813629"/><path d="m335 365 85-37 98 21-88 45z" fill="#d16a42"/><path d="m335 365 95 29v49l-95-28z" fill="url(#alwa)"/><path d="m430 394 88-45v48l-88 46z" fill="#7d3027"/></g>
+  <g fill="#85904f"><path d="m268 390 20-8 12 9-21 8zm99-16 21-8 12 9-21 8zm80 25 21-8 13 9-22 8z"/></g>
+  <g fill="#e6c27b"><circle cx="295" cy="441" r="5"/><circle cx="405" cy="412" r="5"/><circle cx="467" cy="419" r="5"/></g>
+</svg>
