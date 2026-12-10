@@ -1,0 +1,12 @@
+Django>=5.2,<7.0
+pycountry>=24.6
+razorpay>=1.4
+dj-database-url>=2.3
+psycopg[binary]>=3.2
+whitenoise>=6.8
+Pillow>=11.0,<14.0
+django-cloudinary-storage>=0.3.0,<0.4
+google-auth>=2.40
+requests>=2.31
+django-redis>=5.4
+gunicorn>=23,<24; sys_platform != "win32"
