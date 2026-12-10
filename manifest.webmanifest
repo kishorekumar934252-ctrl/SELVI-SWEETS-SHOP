@@ -1,0 +1,19 @@
+{
+  "name": "Selvi Sweets — Virudhunagar",
+  "short_name": "Selvi Sweets",
+  "description": "Indian sweets and savouries from Virudhunagar, Tamil Nadu, with INR pricing.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f2",
+  "theme_color": "#5a1722",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
